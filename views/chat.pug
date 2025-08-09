@@ -1,0 +1,9 @@
+extend layout 
+block content  
+  .container 
+    .chat-container
+      #messages 
+      form#form.chat-form
+        input#input(type='text',placeholder='请输入消息...',autocomplete='off')
+        button(type='submit') 发送
+  script(src='/js/chat.js')

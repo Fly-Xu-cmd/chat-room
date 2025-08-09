@@ -1,0 +1,10 @@
+extend layout 
+block content 
+  .container
+    .login-container 
+      h1= title
+      form(method='post', action='/login' id='loginForm')
+        input(type='text',name='username',placeholder='请输入用户名',required，autocomplete='off')
+        button(type='submit') 进入聊天室
+    #error-message 
+  script(src='/js/login.js')
